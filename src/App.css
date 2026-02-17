@@ -1,0 +1,100 @@
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+.app-container {
+  padding: 20px;
+  display: flex;
+}
+
+.container {
+  flex: 1 1 300px;
+  background: white;
+  border: #cbcaca 1px solid;
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #7b7b7b;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #d1d0d0;
+  padding-bottom: 5px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #cbcaca;
+  border-radius: 4px;
+}
+
+.button-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-upload {
+  background: lightgray;
+}
+
+.btn-create {
+  background: #03a410;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+.button-row {
+  flex-direction: column;
+  }
+}
